@@ -1,8 +1,8 @@
 <h2 align="left">Hi... I'm Ivan 👋  </h2>
-<h4 align="left">🚀 • I'm a MERN Stack Developer passionate about building modern, scalable web applications while exploring new technologies, frameworks, and development practices.</h4>
-<h4 align="left">🚀 • Develop PowerShell scripts to automate workflows, optimize system processes, minimize repetitive tasks, and improve efficiency in system administration.</h4>
-<h4 align="left">🚀 • Manage DevOps workflows, Linux/LAMP environments, virtual machines, and Windows Server, focusing on automation, security, performance, troubleshooting, and reliable IT operations.</h4>
-<h4 align="left">🚀 • Open to new career opportunities where I can contribute my skills, collaborate with talented teams, take on new challenges, and continue learning and growing professionally. If my experience aligns with your needs, feel free to contact me!
+<h4 align="left">🚀 • MERN Stack Developer building modern, scalable web apps.</h4>
+<h4 align="left">🚀 • PowerShell scripting to automate workflows and streamline system administration.</h4>
+<h4 align="left">🚀 • DevOps, Linux/LAMP, VMs and Windows Server: automation, security, and reliable operations.</h4>
+<h4 align="left">🚀 • Open to new opportunities, feel free to reach out!
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="25" height="25" align="center"/></h4>
 <a href="#"><img src="pro.gif" width="100%" height="155px" align="center"/></a>
 <h2 align="left">Connect with me: 🌏 </h2>
