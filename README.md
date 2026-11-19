@@ -1,7 +1,7 @@
 <h2 align="left">Hi... I'm Ivan 👋  </h2>
 <h4 align="left">🚀 • MERN Stack Developer building modern, scalable web apps.</h4>
 <h4 align="left">🚀 • PowerShell scripting to automate workflows and streamline system administration.</h4>
-<h4 align="left">🚀 • DevOps, Linux/LAMP, VMs and Windows Server: automation, security, and reliable operations.</h4>
+<h4 align="left">🚀 • DevOps, Linux, VMs and Windows Server: automation, security, and reliable operations.</h4>
 <h4 align="left">🚀 • Open to new opportunities, feel free to reach out!
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="25" height="25" align="center"/></h4>
 <a href="#"><img src="pro.gif" width="100%" height="155px" align="center"/></a>
