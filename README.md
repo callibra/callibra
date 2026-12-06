@@ -1,3 +1,8 @@
+<div align="center">
+  <a href="https://github.com/callibra" target="_blank" rel="noopener noreferrer">
+    <img src="./new-year-banner.svg" alt="New Year" width="100%" />
+  </a>
+</div>
 <h2 align="left">Hi... I'm Ivan 👋  </h2>
 <h4 align="left">🚀 • MERN Stack Developer building modern, scalable web apps.</h4>
 <h4 align="left">🚀 • PowerShell scripting to automate workflows and streamline system administration.</h4>
@@ -96,15 +101,15 @@
 <div align="center">
   <a href="https://github.com/callibra">
     <img
-      src="https://github-readme-stats.vercel.app/api?username=callibra&show_icons=true&count_private=true&theme=blue-green&title_color=00BFFF&border_radius=12"
-      height="165"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=callibra&theme=github_dark"
+      width="41%"
       alt="GitHub Statistics"
     />
   </a>
   <a href="https://github.com/callibra">
     <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=callibra&layout=compact&theme=blue-green&title_color=00BFFF&border_radius=12"
-      height="165"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=callibra&theme=github_dark"
+      width="41%"
       alt="Most Used Languages"
     />
   </a>
