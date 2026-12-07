@@ -99,20 +99,28 @@
 </div>
 <h2 align="left">GitHub Stats : ✈️ </h2>
 <div align="center">
+
+<div align="center">
+
   <a href="https://github.com/callibra">
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=callibra&theme=github_dark"
-      width="41%"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=callibra&theme=radical"
+      width="49%"
       alt="GitHub Statistics"
     />
   </a>
   <a href="https://github.com/callibra">
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=callibra&theme=github_dark"
-      width="41%"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=callibra&theme=radical"
+      width="49%"
       alt="Most Used Languages"
     />
   </a>
+
+</div>
+
+</div>
+
 </div>
 <br/>
 <p align="center">
