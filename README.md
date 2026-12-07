@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/callibra" target="_blank" rel="noopener noreferrer">
+  <a href="https://holidaywebapp.netlify.app" target="_blank" rel="noopener noreferrer">
     <img src="./new-year-banner.svg" alt="New Year" width="100%" />
   </a>
 </div>
