@@ -104,14 +104,14 @@
 
   <a href="https://github.com/callibra">
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=callibra&theme=radical"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=callibra&theme=radical&title_color=35A99A"
       width="49%"
       alt="GitHub Statistics"
     />
   </a>
   <a href="https://github.com/callibra">
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=callibra&theme=radical"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=callibra&theme=radical&title_color=35A99A"
       width="49%"
       alt="Most Used Languages"
     />
