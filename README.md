@@ -13,7 +13,7 @@
 <h2 align="left">Connect with me: 🌏 </h2>
 <h4 align="left">🚀 • You can reach me through : </h4>
 <div align="left">
-    <a href="https://ivangjorcev.netlify.app/" title="My Website"><img alt="Website" src="https://img.shields.io/badge/Website-007BFF?style=for-the-badge&logo=mozilla&logoColor=white" height="30" style="margin-right: 10px;"/></a>
+    <a href="https://ivangjorcev.netlify.app/" title="My Website"><img alt="Website" src="https://img.shields.io/badge/Website-007BFF?style=for-the-badge&logo=netlify&logoColor=white" height="30" style="margin-right: 10px;"/></a>
     <a href="https://www.linkedin.com/in/ivanivance/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30" style="margin-right: 10px;"/></a>
     <a href="https://www.upwork.com/freelancers/~01aaee95dd05624997" title="Upwork"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-6F2C91?style=for-the-badge&logo=upwork&logoColor=white" height="30" style="margin-right: 10px;"/></a>
     <a href="mailto:gjorcev.ivan@gmail.com" title="Email"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30"/></a>
